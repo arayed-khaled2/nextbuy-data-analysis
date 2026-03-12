@@ -22,3 +22,6 @@ pip install -r requirements.txt
 source .venv/bin/activate
 jupyter notebook
 ```
+
+## Requirements
+Le fichier `requirements.txt` contient les librairies essentielles utilisees dans le notebook.
